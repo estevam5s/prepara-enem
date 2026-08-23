@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { Inter, Sora, JetBrains_Mono } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
 
+import ChatwootLoader from "./ChatwootLoader";
 const inter = Inter({
   subsets: ['latin'],
   variable: '--font-sans',
@@ -142,6 +143,7 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased bg-background text-foreground">
         <ThemeProvider>{children}</ThemeProvider>
+              <ChatwootLoader />
       </body>
     </html>
   );
